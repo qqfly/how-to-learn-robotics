@@ -51,6 +51,10 @@ appeared. Although they're still in an "overfitting" state, they've achieved man
 traditional plan-and-control methods struggle with (like lacing shoes and folding clothes), bringing
 a lot of new capability to robotics.
 
+Further reading: [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
+indexes robot-learning tools, simulators, datasets, and benchmarks. Use it to find software and
+data for experiments after studying the machine learning basics.
+
 ### Reinforcement learning
 
 If you've studied reinforcement learning, you've surely been won over by how minimal its theory is:
